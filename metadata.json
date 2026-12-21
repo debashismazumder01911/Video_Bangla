@@ -1,0 +1,6 @@
+{
+  "name": "Video Bangla to English Translator",
+  "description": "Upload Bengali videos to transcribe spoken Bangla words and sentences, translate them accurately into English, edit results, and export formatted Excel (.xlsx) spreadsheets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
